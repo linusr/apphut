@@ -10,22 +10,31 @@
 <body>
 <main>
 <header><a href="index.html"><img src="icon.png" alt="Stet"></a><h1>Privacy Policy</h1></header>
-<p class="muted">Effective November 29, 2026</p>
+<p class="muted">Effective December 29, 2026</p>
 <p>Stet: AI Keyboard ("Stet") is a keyboard that rewrites, corrects and translates text, with emoji. The developer of Stet does not operate a service for the app, does not collect any data from it, and has no access to what you type.</p>
 
 <h2>Data the app does not collect</h2>
 <p>Stet contains no analytics, advertising, crash-reporting or tracking code, and sends nothing to the developer. Nothing you type is logged.</p>
 
 <h2>When text leaves your iPhone</h2>
-<p>Only when you have turned on <em>Allow sending text to cloud models</em> in the Stet app, added an AI endpoint such as Anthropic, OpenAI or a server of your own, and then run an action on that endpoint. Stet then sends the text you selected or the request you typed, with the action's instruction, straight from your iPhone to that endpoint under your own API key. That provider handles it under its own privacy policy. Turning the setting off stops it.</p>
+<p>Only when you have turned on <em>Allow sending text to cloud models</em> in the Stet app, and added an AI endpoint such as Anthropic, OpenAI or a server of your own. Text then goes straight from your iPhone to that endpoint under your own API key, in these cases:</p>
+<ul>
+<li>When you run an action on that endpoint, Stet sends the text you selected or the request you typed, with the action's instruction.</li>
+<li>If you have also turned on <em>Use cloud models for typing fixes</em>, Stet sends each sentence when you finish it, with the sentence before it for context, and the words you typed when you ask it to write a message for an occasion.</li>
+</ul>
+<p>The provider handles that text under its own privacy policy. Turning the setting off stops it.</p>
 <p>With Apple's on-device model, text is processed on your iPhone and does not leave it.</p>
 
+<h2>Clipboard</h2>
+<p>With Full Access on, the keyboard checks whether you have copied something and whether it is text, a link or an image, so that it can offer to paste it. It does not read what you copied until you tap <em>Paste</em> or <em>Get text</em>, and iOS may ask for your permission then.</p>
+<p>Tapping types the text or link at your cursor. For an image, Stet recognises the words in it on your iPhone and types those; the image is not sent anywhere. Stet does not keep a copy of what you paste. Once pasted, the text is treated like text you typed, so it leaves your iPhone only in the cases described above.</p>
+
 <h2>Full Access</h2>
-<p>iOS asks you to allow Full Access for keyboards that use the network. Stet uses it only to reach the endpoint you chose and to read the settings you made in the Stet app. Emoji and the on-device model work without it.</p>
+<p>iOS asks you to allow Full Access for keyboards that use the network. Stet uses it only to reach the endpoint you chose, to read the settings you made in the Stet app, and to offer to paste what you copied. Emoji and the on-device model work without it.</p>
 
 <h2>Data stored on your devices</h2>
 <ul>
-<li>Your actions, settings, recent emoji and skin tones are kept in the app's own storage and shared with the keyboard through an app group.</li>
+<li>Your actions, snippets, settings, recent emoji and skin tones are kept in the app's own storage and shared with the keyboard through an app group.</li>
 <li>API keys you enter are kept in the iOS Keychain.</li>
 </ul>
 <p>Deleting the app removes this data from your device.</p>
