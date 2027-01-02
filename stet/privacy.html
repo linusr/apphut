@@ -10,7 +10,7 @@
 <body>
 <main>
 <header><a href="index.html"><img src="icon.png" alt="Stet"></a><h1>Privacy Policy</h1></header>
-<p class="muted">Effective December 29, 2026</p>
+<p class="muted">Effective January 2, 2027</p>
 <p>Stet: AI Keyboard ("Stet") is a keyboard that rewrites, corrects and translates text, with emoji. The developer of Stet does not operate a service for the app, does not collect any data from it, and has no access to what you type.</p>
 
 <h2>Data the app does not collect</h2>
@@ -21,20 +21,27 @@
 <ul>
 <li>When you run an action on that endpoint, Stet sends the text you selected or the request you typed, with the action's instruction.</li>
 <li>If you have also turned on <em>Use cloud models for typing fixes</em>, Stet sends each sentence when you finish it, with the sentence before it for context, and the words you typed when you ask it to write a message for an occasion.</li>
+<li>When you tap <em>Reply</em> or <em>Paste as…</em>, Stet sends the text you copied, or the words it found in an image you copied, with the action's instruction or the request you typed. It asks the first time, and <em>Use cloud models for copied text</em> in the Stet app turns this off.</li>
 </ul>
 <p>The provider handles that text under its own privacy policy. Turning the setting off stops it.</p>
 <p>With Apple's on-device model, text is processed on your iPhone and does not leave it.</p>
 
 <h2>Clipboard</h2>
-<p>With Full Access on, the keyboard checks whether you have copied something and whether it is text, a link or an image, so that it can offer to paste it. It does not read what you copied until you tap <em>Paste</em> or <em>Get text</em>, and iOS may ask for your permission then.</p>
-<p>Tapping types the text or link at your cursor. For an image, Stet recognises the words in it on your iPhone and types those; the image is not sent anywhere. Stet does not keep a copy of what you paste. Once pasted, the text is treated like text you typed, so it leaves your iPhone only in the cases described above.</p>
+<p>With Full Access on, the keyboard checks whether you have copied something and whether it is text, a link or an image, so that it can offer to paste it. It does not read what you copied until you tap <em>Paste</em>, <em>Get text</em>, <em>Paste as…</em>, <em>Reply</em> or <em>+</em>, and iOS may ask for your permission then.</p>
+<p><em>Paste</em> types the text or link at your cursor. For an image, <em>Get text</em> recognises the words in it on your iPhone and types those; the image is not sent anywhere. Stet keeps a copy of what you copied only if you save it to the clipboard list. Once pasted, the text is treated like text you typed, so it leaves your iPhone only in the cases described above.</p>
+
+<h2>Clipboard list</h2>
+<p>Tapping <em>+</em>, or choosing Stet in the Share menu of another app, saves that text, link or image to a list in Stet. The list is kept only on your iPhone, is left out of iCloud and computer backups, and cannot be read while the iPhone is locked. It holds up to 20 items. Each one disappears from the list after a day and is deleted the next time Stet opens; you can also delete items yourself at any time.</p>
+<p>Choosing an image in the list puts it back on the clipboard, where the app you paste it into can read it.</p>
+<p>Some apps, such as Safari, share a picture as its web address. When you share such an address to Stet and it ends in an image file name, Stet downloads the picture from that website, which sees the request as it would from a browser. Stet does not open any other address you share.</p>
 
 <h2>Full Access</h2>
-<p>iOS asks you to allow Full Access for keyboards that use the network. Stet uses it only to reach the endpoint you chose, to read the settings you made in the Stet app, and to offer to paste what you copied. Emoji and the on-device model work without it.</p>
+<p>iOS asks you to allow Full Access for keyboards that use the network. Stet uses it only to reach the endpoint you chose, to read the settings you made in the Stet app, to offer to paste what you copied, and to keep the clipboard list. Emoji and the on-device model work without it.</p>
 
 <h2>Data stored on your devices</h2>
 <ul>
 <li>Your actions, snippets, settings, recent emoji and skin tones are kept in the app's own storage and shared with the keyboard through an app group.</li>
+<li>Items you save to the clipboard list are kept in the same place, as described above.</li>
 <li>API keys you enter are kept in the iOS Keychain.</li>
 </ul>
 <p>Deleting the app removes this data from your device.</p>
